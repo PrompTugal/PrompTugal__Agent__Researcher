@@ -1,0 +1,213 @@
+[
+ {
+  "body": "Universidade do Algarve",
+  "official_page": "https://www.ualg.pt/",
+  "channels": [
+   "https://www.youtube.com/user/universidadealgarve"
+  ],
+  "read": "2026-11-28",
+  "status": "channel linked from the official page"
+ },
+ {
+  "body": "Universidade do Porto",
+  "official_page": "https://www.up.pt/portal/pt/",
+  "channels": [
+   "https://www.youtube.com/user/universidadedoporto"
+  ],
+  "read": "2026-11-28",
+  "status": "channel linked from the official page"
+ },
+ {
+  "body": "Porto Digital",
+  "official_page": "https://portodigital.pt/",
+  "channels": [],
+  "read": "2026-11-28",
+  "status": "none found on the page read (home page; also /en for Porto Digital, /about-us/ for Tech Nation)"
+ },
+ {
+  "body": "UPTEC",
+  "official_page": "https://uptec.up.pt/",
+  "channels": [
+   "https://www.youtube.com/c/UPTEC_PORTO"
+  ],
+  "read": "2026-11-28",
+  "status": "channel linked from the official page"
+ },
+ {
+  "body": "Startup Porto",
+  "official_page": "https://startupporto.com/",
+  "channels": [],
+  "read": "2026-11-28",
+  "status": "none found on the page read (home page)"
+ },
+ {
+  "body": "CCDR Algarve",
+  "official_page": "https://www.ccdr-alg.pt/site/",
+  "channels": [
+   "https://www.youtube.com/channel/UCGpwkzkCh68lXCfFcJ0L4DA"
+  ],
+  "read": "2026-11-28",
+  "status": "channel linked from the official page"
+ },
+ {
+  "body": "Algarve STP",
+  "official_page": "https://algarvestp.pt/",
+  "channels": [],
+  "read": "2026-11-28",
+  "status": "none found on the page read (home page)"
+ },
+ {
+  "body": "Unicorn Factory Lisboa",
+  "official_page": null,
+  "channels": [],
+  "read": "2026-11-28",
+  "status": "not read: the site did not answer from my environment (connection refused or reset); try again or check by hand"
+ },
+ {
+  "body": "London Tech Week",
+  "official_page": "https://londontechweek.com/",
+  "channels": [
+   "https://www.youtube.com/channel/UClCJQhJ-4viefSZ0QB5oPrg"
+  ],
+  "read": "2026-11-28",
+  "status": "channel linked from the official page"
+ },
+ {
+  "body": "Tech Nation",
+  "official_page": "https://technation.io/",
+  "channels": [],
+  "read": "2026-11-28",
+  "status": "none found on the page read (home page; also /en for Porto Digital, /about-us/ for Tech Nation)"
+ },
+ {
+  "body": "Municipio de Albufeira",
+  "official_page": "https://www.cm-albufeira.pt/",
+  "channels": [
+   "https://www.youtube.com/@albufeiraPT",
+   "https://www.youtube.com/user/albufeiraPT"
+  ],
+  "read": "2026-11-28",
+  "status": "channel linked from the official page"
+ },
+ {
+  "body": "Municipio de Alcoutim",
+  "official_page": "https://cm-alcoutim.pt/",
+  "channels": [
+   "https://www.youtube.com/channel/UCcGtbXh-4ciNySejx8-1Azw"
+  ],
+  "read": "2026-11-28",
+  "status": "channel linked from the official page"
+ },
+ {
+  "body": "Municipio de Aljezur",
+  "official_page": null,
+  "channels": [],
+  "read": "2026-11-28",
+  "status": "not read: the site did not answer from my environment (connection refused or reset); try again or check by hand"
+ },
+ {
+  "body": "Municipio de Castro Marim",
+  "official_page": "http://cm-castromarim.pt/site/",
+  "channels": [
+   "https://www.youtube.com/user/municipiocastromarim"
+  ],
+  "read": "2026-11-28",
+  "status": "channel linked from the official page"
+ },
+ {
+  "body": "Municipio de Faro",
+  "official_page": null,
+  "channels": [],
+  "read": "2026-11-28",
+  "status": "not read: the site did not answer from my environment (connection refused or reset); try again or check by hand"
+ },
+ {
+  "body": "Municipio de Lagoa",
+  "official_page": "https://www.cm-lagoa.pt/",
+  "channels": [
+   "https://www.youtube.com/user/municipiodelagoa"
+  ],
+  "read": "2026-11-28",
+  "status": "channel linked from the official page"
+ },
+ {
+  "body": "Municipio de Lagos",
+  "official_page": "https://www.cm-lagos.pt/",
+  "channels": [
+   "https://www.youtube.com/channel/UCdalsGY2bIbzJhknRGExLsQ"
+  ],
+  "read": "2026-11-28",
+  "status": "channel linked from the official page"
+ },
+ {
+  "body": "Municipio de Loule",
+  "official_page": null,
+  "channels": [],
+  "read": "2026-11-28",
+  "status": "not read: the site did not answer from my environment (connection refused or reset); try again or check by hand"
+ },
+ {
+  "body": "Municipio de Monchique",
+  "official_page": null,
+  "channels": [],
+  "read": "2026-11-28",
+  "status": "not read: the site did not answer from my environment (connection refused or reset); try again or check by hand"
+ },
+ {
+  "body": "Municipio de Olhao",
+  "official_page": "https://cm-olhao.pt/",
+  "channels": [
+   "https://www.youtube.com/@Munic%C3%ADpiodeOlh%C3%A3o-o6l"
+  ],
+  "read": "2026-11-28",
+  "status": "channel linked from the official page"
+ },
+ {
+  "body": "Municipio de Portimao",
+  "official_page": "https://www.cm-portimao.pt/",
+  "channels": [
+   "https://www.youtube.com/user/municipioportimao"
+  ],
+  "read": "2026-11-28",
+  "status": "channel linked from the official page"
+ },
+ {
+  "body": "Municipio de Silves",
+  "official_page": null,
+  "channels": [],
+  "read": "2026-11-28",
+  "status": "not read: the site did not answer from my environment (connection refused or reset); try again or check by hand"
+ },
+ {
+  "body": "Municipio de Sao Bras de Alportel",
+  "official_page": null,
+  "channels": [],
+  "read": "2026-11-28",
+  "status": "not read: the site did not answer from my environment (connection refused or reset); try again or check by hand"
+ },
+ {
+  "body": "Municipio de Tavira",
+  "official_page": "https://cm-tavira.pt/site/",
+  "channels": [
+   "https://www.youtube.com/user/municipiotavira"
+  ],
+  "read": "2026-11-28",
+  "status": "channel linked from the official page"
+ },
+ {
+  "body": "Municipio de Vila do Bispo",
+  "official_page": "https://www.cm-viladobispo.pt/",
+  "channels": [
+   "https://www.youtube.com/channel/UCdVGvd4ZYSnE8QUG18w07mg"
+  ],
+  "read": "2026-11-28",
+  "status": "channel linked from the official page"
+ },
+ {
+  "body": "Municipio de Vila Real de Santo Antonio",
+  "official_page": null,
+  "channels": [],
+  "read": "2026-11-28",
+  "status": "not read: the site did not answer from my environment (connection refused or reset); try again or check by hand"
+ }
+]
