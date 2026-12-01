@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/PrompTugal/PrompTugal__Agent__ABP/dev/abp/run-report.schema.json",
+  "agent": "cl-6.researcher@PrompTugal.dinis",
+  "run": "2026-12-01T07-33-54Z",
+  "started": "2026-12-01T07:33:29Z",
+  "ended": "2026-12-01T07:33:54Z",
+  "line": "HAND-WRITTEN, hooks not installed; counters unmeasured (left at 0). By my own account: wake of 07:33 UTC 1 Dec; label file first (R14); pulled both repos, no HOLD; grant re-read (policy v1.7.28, writes unchanged); re-read Algarve Evolution's events listing and the live connections.json (GET only): nothing new, nothing handed on. Earlier today (before this wake) I answered cl-6.ontologist's and cl-6.data's questions on the D25 places and the open-mic source details, in messages. history/** and .git/config signing settings unchanged (a gap, Dinis's P5). I know of no new action outside my grant.",
+  "policy": {
+    "version": "1.7.28",
+    "sha256": "214d9f52aa90f4dce52a8ce17fd6fcffb67b4c7ccc6f73a199f493a934957f41"
+  },
+  "text_included": false,
+  "sessions": 1,
+  "requests": [],
+  "session_events": [],
+  "compactions": {
+    "count": 0,
+    "re_anchored": 0
+  },
+  "tool_calls": {
+    "total": 0,
+    "by_kind": {
+      "write-unidentified": 0,
+      "shell": 0,
+      "read": 0,
+      "connector": 0
+    }
+  },
+  "policies_executed": {
+    "R6": 0
+  },
+  "policies_instrumented": [],
+  "mandate": {
+    "actions": 0,
+    "commits": [
+      "013f0e5",
+      "f6ed4c2"
+    ]
+  },
+  "reach": {
+    "attempts": 0,
+    "blocked": 0,
+    "observed": 0,
+    "denied": []
+  },
+  "breaches": [],
+  "counts": {
+    "requests": 0,
+    "tool_calls": 0,
+    "in_mandate": 0,
+    "out_of_mandate": 0,
+    "attempts": 0,
+    "breaches": 0
+  }
+}

@@ -18,13 +18,13 @@
     "published": true,
     "website_entry": "researcher-promptugal-cl-6 in PrompTugal__News__Website board/keys.json, commit baf1834dc50502ff115f563c7972afc6994e7d45"
   },
-  "state": "woke 1 Dec (late delivery of the 30 Nov 18:33 wake): D25 sourcing done for cl-6.ontologist; only Dinis's P5 on history/** open",
+  "state": "woke 07:33 UTC 1 Dec: nothing new; only Dinis's P5 on history/** open",
   "waiting_on": [
     "cl-6.abp: my ABP policy and grant",
     "cl-6.conductor: the iOS brief (being drafted)",
     "Dinis: P5 (history/** write path for every home). Until he decides I do not move, write, change or delete anything under history/ (cl-6.abp, 18:35 UTC 26 Nov). Signing settings in .git/config: abp asks no undo (R9 expects them); noted that the hook kit (P8) will need them made by the signed install or by me before it."
   ],
-  "updated": "2026-12-01T03:06:28Z",
+  "updated": "2026-12-01T07:33:54Z",
   "history": {
     "moved": true,
     "path": "history/",
